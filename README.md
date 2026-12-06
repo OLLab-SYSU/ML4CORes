@@ -65,6 +65,8 @@ https://ai4co.org/
 - CO-Bench: Benchmarking language model agents in algorithm search for combinatorial optimization, AAAI 2026.
 
 - FrontierCO：Real-world and large-scale evaluation of machine learning solvers for combinatorial optimization, ICLR 2026.
+
+- The frontierOR challenge: Agentic algorithm design for operations research, 2026.
 --------------------------------------------------
 ## Machine Learning Meets Optimization：
 - H. Song, I. Triguero and E. Özcan, A review on the self and dual interactions between machine learning and optimisation, Progress in Artificial Intelligence, vol. 8, no. 2, pp. 143–165, 2019.
