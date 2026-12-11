@@ -2,7 +2,7 @@
 ### Optimization in the Era of AI [Lecture](https://web.mit.edu/1.041/www/lectures/L23-guest-lecture-Yining-Ma-2026sp.pdf).
 - End-to-end AI：Neural Combinatorial Optimization (NCO)
 - AI + OR：Learning-Guided Optimization (LGO)
-- LLM and Agentic AI for Model, Optimization, and Decision
+- LLM and Agentic AI: Model, Optimization, and Decision
 
 ## LLMs and NCO for Vehicle Routing Problem (VRP)：
 
