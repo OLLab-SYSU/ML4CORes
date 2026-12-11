@@ -4,10 +4,10 @@
 - AI + OR：Learning-Guided Optimization (LGO) [2015-]
 - LLM and Agentic AI: Model, Optimization, and Decision [2023-]
 
-## LLMs and NCO for Vehicle Routing Problem (VRP)：
+## LLMs and NCO for Vehicle Routing Problem (VRP)
 
 #### LLMAgent4VRP
-- [Agentic-CO]%(https://github.com/ZouZhengF/Agentic-CO)
+- Agentic-CO
 #### LLM4VRP
 - [Vehicle Routing Problem Meets Large Language Models: An Overview and Perspectives](https://arxiv.org/abs/2607.00604), 2026. [GitHub](https://github.com/xianchaoxiu/LLM4OR)
 
