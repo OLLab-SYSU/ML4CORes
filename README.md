@@ -1,4 +1,5 @@
 # Resourse of ML4CO
+### Optimization in the Era of AI [Lecture](https://web.mit.edu/1.041/www/lectures/L23-guest-lecture-Yining-Ma-2026sp.pdf).
 
 ## LLMs and NCO for Vehicle Routing Problem (VRP)：
 
